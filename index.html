@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nana's 65th Birthday Celebration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">Nana's 65th</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#message">Message</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="toggle navigation">&#9776;</button>
+    </nav>
+
+    <section id="home" class="section active">
+        <div class="hero">
+            <canvas id="fireworks-canvas"></canvas>
+            <div class="hero-content">
+                <div class="celebration-banner">
+                    <span>🎉</span>
+                    <h1>Happy 65th Birthday, Nana!</h1>
+                    <span>🎉</span>
+                </div>
+                <div class="hero-photo-wrapper">
+                    <img src="nana_birthday.jpeg" alt="Nana" class="hero-photo">
+                    <div class="photo-overlay"></div>
+                </div>
+                <p class="hero-subtitle">Celebrating 65 wonderful years of love, laughter, and legacy.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Nana</h2>
+            <div class="about-grid">
+                <div class="about-photo">
+                    <img src="nana_and_kids.jpeg" alt="Nana with the kids">
+                </div>
+                <div class="about-text">
+                    <p class="intro">Nana is the heart of our family. For 65 years she has been a beacon of kindness, wisdom, and unstoppable energy. Here are just some of the incredible things she has accomplished along the way.</p>
+                    <ul class="achievements">
+                        <li><strong>Master Gardener</strong> — Grew award-winning prize dahlias for three consecutive county fairs.</li>
+                        <li><strong>Community Hero</strong> — Founded the local neighbourhood soup kitchen that has served over 10,000 warm meals.</li>
+                        <li><strong>Marathon Runner</strong> — Completed the town charity 5K twelve times, raising funds for the children's hospital.</li>
+                        <li><strong>Family Historian</strong> — Traced the family tree back five generations and filled three photo albums.</li>
+                        <li><strong>Secret Baker</strong> — Her lemon drizzle cake is famous at every school bake sale and birthday party.</li>
+                        <li><strong>Knitting Champion</strong> — Knitted over 200 hats and blankets for newborn babies at the local hospital.</li>
+                        <li><strong>Storyteller Supreme</strong> — Knows 47 bedtime stories by heart and never tells them the same way twice.</li>
+                        <li><strong>Dance Floor Legend</strong> — Taught the entire family the Electric Slide at the 2010 reunion.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="message" class="section">
+        <div class="container">
+            <h2>Send Nana a Birthday Message</h2>
+            <p class="page-intro">Write a heartfelt message and we will read it aloud for the celebration.</p>
+            <div class="message-form">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" placeholder="Enter your name">
+                <label for="birthday-message">Your Message</label>
+                <textarea id="birthday-message" rows="6" placeholder="Write your birthday wishes here..."></textarea>
+                <button id="send-message-btn" class="btn-primary">Send Message</button>
+                <div id="message-status" class="status"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact</h2>
+            <p class="page-intro">Want to get in touch with the party planning crew? Drop us a note below.</p>
+            <div class="contact-form">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" placeholder="Your name">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" placeholder="your@email.com">
+                <label for="contact-note">Note</label>
+                <textarea id="contact-note" rows="5" placeholder="Your question or RSVP"></textarea>
+                <button id="contact-btn" class="btn-primary">Send</button>
+                <div id="contact-status" class="status"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with love for Nana's 65th birthday.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
